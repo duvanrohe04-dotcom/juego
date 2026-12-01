@@ -1,0 +1,12 @@
+# Caché y archivos generados por Godot 4
+.godot/
+/android/
+
+# Exportaciones del juego
+/export/
+*.exe
+*.pck
+
+# Sistema
+Thumbs.db
+.DS_Store

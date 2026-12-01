@@ -1,0 +1,7 @@
+﻿Musica (todas CC0 - dominio publico, de OpenGameArt.org):
+- menu.ogg: "I think I'd stay (jungle chill)" - emmntt  https://opengameart.org/content/i-think-id-stay-jungle-chill
+- level_easy.mp3: "Happy Adventure (Loop)"  https://opengameart.org/content/happy-adventure-loop
+- level_hard.mp3: "Epic at the Jungle"  https://opengameart.org/content/epic-at-the-jungle
+
+Efectos de sonido (CC0): "The Essential Retro Video Game Sound Effects Collection [512 sounds]" - Juhani Junkala
+https://opengameart.org/content/512-sound-effects-8-bit-style
